@@ -1,9 +1,10 @@
 {
+  "type": "module",
   "dependencies": {
     "@prisma/client": "^6.15.0",
     "@solana/web3.js": "^1.98.4",
     "@web3auth/modal": "^9.6.0",
-    "axios": "^1.11.0",
+    "axios": "^1.12.2",
     "bcryptjs": "^3.0.0",
     "bs58": "^6.0.0",
     "bullmq": "^5.58.5",
@@ -14,24 +15,26 @@
     "helmet": "^8.1.0",
     "js-base64": "^3.7.7",
     "jsonwebtoken": "^9.0.2",
+    "kafkajs": "^2.2.4",
     "redis": "^5.8.2",
     "vercel": "^41.2.2",
     "zod": "^3.25.76"
   },
   "scripts": {
     "test": "jest",
-    "start": "nodemon index.js",
-    "dev": "nodemon index.js",
-    "build": "echo 'No build step required'",
-    "migrate": "npx prisma migrate dev",
-    "migrate:deploy": "npx prisma migrate deploy",
-    "studio": "npx prisma studio",
-    "init-db": "node scripts/init-db.js",
-    "postinstall": "npx prisma generate"
+    "start": "node dist/index.js",
+    "build": "tsc -b"
   },
   "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/cookie-parser": "^1.4.9",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jest": "^30.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.7.2",
+    "cookie-parser": "^1.4.7",
     "jest": "^29.7.0",
-    "nodemon": "^3.1.10",
-    "prisma": "^6.15.0"
+    "nodemon": "^3.1.10"
   }
 }
